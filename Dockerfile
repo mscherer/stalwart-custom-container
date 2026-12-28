@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-minimal@sha256:3d337276077d8003fbdd684af088259a4bd09621b624cd7f18fde22805b4eac1
+FROM quay.io/fedora/fedora-minimal@sha256:f71556890074708e3ace907b52d4ce4735a7c2fe21d8b20b68b26e8cfb867966
 
 
 
